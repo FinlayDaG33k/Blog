@@ -11,13 +11,13 @@ As such, I started looking at a new pen-tablet, preferably one that has either 3
 
 After some looking around, I found the `Huion Inspiroy 2 S` and costing only 50 euro on sale on their European-storefront (this is a key detail for later), it was quite a good deal.  
 
-<img src="storefront.png" width="200" />
+<img src="img/storefront.png" style="max-width:200px;max-height:200px;" />
 
-So on the 1st of November 2026, I placed my order and two days later, it was in my hands. <img src="emotes/kannayay.png" width="16px">
+So on the 1st of November 2026, I placed my order and two days later, it was in my hands. <img src="emotes/kannayay.webp" width="16px">
 
 **NOTE**: This is not written as legal advice.  
 I am not a lawyer nor have I studied law.  
-This entire case is written on the basis of what I know and how I interpreted the law.
+This entire case is written on the basis of what I know and how I interpreted the law at the time.
 
 ## It's... Not for me...
 
@@ -40,7 +40,7 @@ I'm from Europe and pretty much all storefronts I have encountered, have a butto
 For Huion's storefront, this wasn't the case.
 Instead, you had to go to a [*completely separate* place](https://support.huion.com/en/support/tickets/new) to fill in a form and select "Return/Refund".
 
-<img src="ticket-1.png" width="200" />
+<img src="img/ticket-1.png" style="max-width:200px;max-height:200px;"/>
 
 I thought nothing of it at first but boii wa this only the start of issues. <img src="emotes/Ayumusus.png" width="16px">
 
@@ -100,7 +100,7 @@ If you are unable to provide a video to verify the product issue, we cannot issu
 Looking forward to your reply.
 ```
 
-At the first line, my spidey-senses already started tingling but maybe that was just them being "more generous" than legally required?... <img src="emotes/kannayay.png" width="16px">
+At the first line, my spidey-senses already started tingling but maybe that was just them being "more generous" than legally required?... <img src="emotes/kannayay.webp" width="16px">
 Yea, no... I was wrong, for they told me I had to pay an 8% processing fee (~&euro;4.00) and bear the cost for shipping...  
 Additionally, they *require* me to show a video to verify the issue?..
 
@@ -154,6 +154,10 @@ Have a wonderful day ahead.
 ```
 
 Of course, I have snapshotted their [T&C](https://web.archive.org/web/20260821091959/https://store.huion.com/eu/pages/terms-of-use) as well as their [Refund Policy](https://web.archive.org/web/20261110114625/https://store.huion.com/eu/pages/refund-return).
+
+<img src="img/refund-return.jpg" style="max-width:200px;max-height:200px;" />
+
+<img src="img/terms-of-use.jpg" style="max-width:200px;max-height:200px;" />
 
 But here is why it's broken: They never mentioned the fees or anything in their T&C.  
 They did mentioned it in their *return policy* but this was nowhere in their T&C.  
@@ -296,8 +300,43 @@ Please let me know as soon as the package is picked up or dropped off so that I 
 ```
 
 I don't know why they mentioned the "replacement unit" but I recon this was just due to cookie-cutter responses.  
-In the end, they did send the return label, I shipped it back and I did get the full &euro;49.99 back as they promised. <img src="emotes/tamapog.png" width="16px">
+In the end, they did send the return label, I shipped it back and I did get the full &euro;49.99 back as they promised. <img src="emotes/tamapog.webp" width="16px">
 
 ## Escalation to ECC (or rather, lackthereof)
 
+Of course, this incident likely isn't isolated.  
+However, many people will likely fall into one of two categories:
+
+1. Do not know their rights (paying the 8% + return shipping + their shipping cost).  
+2. Decide it's not worth the hassle and keep the product (and either selling it themselves or putting in in a drawer or something).
+
+However, in either way, you as the customer lose.  
+Since these practises seem, by law, to be illegal here in Europe, I have decided to escalate it to the ECC ("European Consumer Centres Network") in the hopes they will step in.  
+However, this turned out to be a bit more difficult than I had hoped.  
+When trying to go to the [Dutch ECC representative](https://www.eccnederland.nl/nl/contact), I am quickly faced with an issue...
+
+You see, the ECC *only* handles disputes between a business and consumer *within the EU*...  
+Huion, however... is from Hong Kong... And as a result, the ECC will do absolutely nothing here.  
+"Consumer protection" my ass. <img src="emotes/arofu.png" width="16px">
+
+<img src="img/ecc-nl.png" style="max-width:200px;max-height:200px;" />
+
+However, I remembered a case from a while ago where Temu (based in West-Taiwan), did have to bend their knee to the Dutch ACM ("Authoriteit Consument en Markt").  
+So I went there instead, filled out their form and...  
+
+It's been nearly a month now since then and I've heard absolutely crap from them.  
+So yea, not counting on them either.
+
 ## Final Words
+
+It's a real shame honestly that Huion decided to conduct themselves in such manner.  
+But what is an even bigger shame, is how little methods the average consumer really has to get back to them.  
+The ECC won't do anything, the ACM (in case of The Netherlands) won't do anything... So all you *really* can do, is make your stand during the ticket, or if you're really inclined to, actually turn it into a lawsuit (good luck with the resources and time you'll be spending though).  
+Huion suits may likely know this so they won't update their policy anytime soon.  
+This is also why I decided to publish this post, in the hopes *someone* that has the same situation stumbles upon it and knows that, if their are an EU customer and they bought it from their "marketed to Europe" storefront, they have the right on a full refund.
+Additionally, I do hope that the ECC will take note of it at some point so that they will actually force Huion (and many companies like it) to stop these scam practises.  
+
+These are tactics that a trustworthy company should not even remotely be considering.
+I will personally cease all business with Huion as a result.
+
+Thanks for reading, stay safe out there!
