@@ -11,7 +11,7 @@ As such, I started looking at a new pen-tablet, preferably one that has either 3
 
 After some looking around, I found the `Huion Inspiroy 2 S` and costing only 50 euro on sale on their European-storefront (this is a key detail for later), it was quite a good deal.  
 
-<img src="img/storefront.png" style="max-width:200px;max-height:200px;" />
+<img src="img/storefront.png" width="200" />
 
 So on the 1st of November 2026, I placed my order and two days later, it was in my hands. <img src="emotes/kannayay.webp" width="16px">
 
@@ -40,7 +40,7 @@ I'm from Europe and pretty much all storefronts I have encountered, have a butto
 For Huion's storefront, this wasn't the case.
 Instead, you had to go to a [*completely separate* place](https://support.huion.com/en/support/tickets/new) to fill in a form and select "Return/Refund".
 
-<img src="img/ticket-1.png" style="max-width:200px;max-height:200px;"/>
+<img src="img/ticket-1.png"  width="200"/>
 
 I thought nothing of it at first but boii wa this only the start of issues. <img src="emotes/Ayumusus.png" width="16px">
 
@@ -155,9 +155,9 @@ Have a wonderful day ahead.
 
 Of course, I have snapshotted their [T&C](https://web.archive.org/web/20260821091959/https://store.huion.com/eu/pages/terms-of-use) as well as their [Refund Policy](https://web.archive.org/web/20261110114625/https://store.huion.com/eu/pages/refund-return).
 
-<img src="img/refund-return.jpg" style="max-width:200px;max-height:200px;" />
+<img src="img/refund-return.jpg"  width="200" />
 
-<img src="img/terms-of-use.jpg" style="max-width:200px;max-height:200px;" />
+<img src="img/terms-of-use.jpg" width="200" />
 
 But here is why it's broken: They never mentioned the fees or anything in their T&C.  
 They did mentioned it in their *return policy* but this was nowhere in their T&C.  
@@ -319,7 +319,7 @@ You see, the ECC *only* handles disputes between a business and consumer *within
 Huion, however... is from Hong Kong... And as a result, the ECC will do absolutely nothing here.  
 "Consumer protection" my ass. <img src="emotes/arofu.png" width="16px">
 
-<img src="img/ecc-nl.png" style="max-width:200px;max-height:200px;" />
+<img src="img/ecc-nl.png" width="200" />
 
 However, I remembered a case from a while ago where Temu (based in West-Taiwan), did have to bend their knee to the Dutch ACM ("Authoriteit Consument en Markt").  
 So I went there instead, filled out their form and...  
