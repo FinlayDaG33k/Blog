@@ -6,4 +6,4 @@ This is mostly a band-aid fix for GitHub Markdown (and Markdown in general) lack
 # HTML codes
 
 - Emotes: `<img src="emotes/emote.png" width="16px">`
-- Images: `<img src="path_to_image" width="200" />`
+- Images: `<img src="path_to_image" style="max-width:200px;max-height:200px;" />`
